@@ -37,3 +37,4 @@ Thumbs.db
 /.claude
 /storage/framework/slot-status.lock
 /storage/framework/buy-queue.json
+/storage/framework/db-connect.gate
