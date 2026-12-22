@@ -1,0 +1,26 @@
+{
+  "id": "/",
+  "name": "DigiGrow",
+  "short_name": "DigiGrow",
+  "description": "DigiGrow NFT platform: buy NFTs, track your wallet, team and earnings.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#0c0d16",
+  "theme_color": "#d97706",
+  "lang": "en-IN",
+  "categories": ["finance", "business"],
+  "icons": [
+    { "src": "/assets/pwa/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/pwa/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/pwa/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/assets/pwa/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Buy NFT", "url": "/nft/buy?source=pwa", "icons": [{ "src": "/assets/pwa/icon-192.png", "sizes": "192x192" }] },
+    { "name": "E-Wallet", "url": "/e-wallet?source=pwa", "icons": [{ "src": "/assets/pwa/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Deposits", "url": "/deposits?source=pwa", "icons": [{ "src": "/assets/pwa/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
